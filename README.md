@@ -53,10 +53,7 @@ etl-financas-pessoais/
 │   ├── extract/               # Planilhas Excel de entrada (ex: financas_2024.xlsx)
 │   ├── transform/             # Arquivos raw — saída do Extract
 │   └── load/                  # Arquivos tratados — entrada do Power BI
-│
-└── tests/
-    ├── conftest.py
-    └── test_transform.py      # 44 testes unitários das funções de transform
+
 ```
 
 ---
@@ -111,14 +108,6 @@ python extract_despesas.py
 python transform_receitas.py
 python transform_despesas.py
 ```
-
-### 5. Executar os testes
-
-```bash
-pytest tests/ -v
-```
-
----
 
 ## Detalhamento das etapas
 
@@ -189,4 +178,4 @@ Motor de regras baseado em prefixos e padrões textuais, seguido de mapeamento p
 
 **Victor**  
 Análise de Dados | Python · SQL · Power BI  
-[LinkedIn](https://linkedin.com/in/seu-perfil) · [GitHub](https://github.com/seu-usuario)
+[LinkedIn](https://www.linkedin.com/in/victor-martins1/) · [GitHub](https://github.com/euvictorfelipe)
