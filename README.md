@@ -49,11 +49,10 @@ etl-financas-pessoais/
 │
 ├── requirements.txt
 │
-├── data/
-│   ├── extract/               # Planilhas Excel de entrada (ex: financas_2024.xlsx)
-│   ├── transform/             # Arquivos raw — saída do Extract
-│   └── load/                  # Arquivos tratados — entrada do Power BI
-
+└── data/
+    ├── extract/               # Planilhas Excel de entrada (ex: financas_2024.xlsx)
+    ├── transform/             # Arquivos raw — saída do Extract
+    └── load/                  # Arquivos tratados — entrada do Power BI
 ```
 
 ---
@@ -67,7 +66,6 @@ etl-financas-pessoais/
 | openpyxl | Leitura e escrita de arquivos Excel |
 | pathlib | Gestão de caminhos de forma portável |
 | re / unicodedata | Normalização de texto |
-| pytest | Testes unitários |
 | Power BI | Dashboard de visualização |
 
 ---
@@ -108,6 +106,8 @@ python extract_despesas.py
 python transform_receitas.py
 python transform_despesas.py
 ```
+
+---
 
 ## Detalhamento das etapas
 
